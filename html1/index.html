@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id = "title">freeCodeCamp Survey Form</h1>
+    <p id = "description">Thank you for taking the time to help us improve the platform</p>
+    <form id = "survey-form">
+      <label for = "name" id = "name-label">Name</label>
+      <input required  type = "text" id = "name" name  = "name" placeholder = "Enter your name">
+      <div></div>
+      <label for = "email" id = "email-label">Email</label>
+      <input required type = "email" id = "email" name  = "email" placeholder = "Enter your Email">
+      <div></div>
+      <label for = "number" id = "number-label">Age(optional)</label>
+      <input type = "number" id = "number" name  = "number" placeholder = "Age" style = "width: 3rem" min = 4 max = "100">
+      <br></br>
+      <label for="dropdown">Which option best describes your current role?</label>
+      <br></br>
+      <select id="dropdown" name="role">
+  <option value="" disabled selected>Select current role</option>
+  <option value="student">Student</option>
+  <option value="job">Full Time Job</option>
+  <option value="learner">Full Time Learner</option>
+  <option value="other">Other</option>
+      </select>
+      <p>Would you recommend freeCodeCamp to a friend?</p>
+      <div></div>
+      <input type = "radio" name = "recommend" id = "Definitely" value = "Definitely">
+      <label for = "Definitely">Definitely</label>
+      <input type = "radio" name = "recommend" id = "Maybe" value = "Maybe">
+      <label for = "Maybe">Maybe</label>
+      <input type = "radio" name = "recommend" id = "Not sure" value = "Not sure">
+      <label for = "Not sure">Not sure</label>
+      <p>What would you like to see improved? (Check all that apply)</p>
+      <input type = "checkbox" id = "Front-end Projects" value = "Front-end Projects" name = "checkbox">
+      <label for = "Front-end Projects">Front-end Projects</label>
+      <input type = "checkbox" id = "Back-end Projects" value = "Back-end Projects" name = "checkbox">
+      <label for = "Back-end Projects">Back-end Projects</label>
+      <input type = "checkbox" id = "Date Visualization" value = "Date Visualization" name = "checkbox">
+      <label for = "Date Visualization">Date Visualization</label>
+      <input type = "checkbox" id = "Challenges" value = "Challenges" name = "checkbox">
+      <label for = "Challenges">Challenges</label>
+      <input type = "checkbox" id = "Open Source Community" value = "Open Source Community" name = "checkbox">
+      <label for = "Open Source Community">Open Source Community</label>
+      <p>Any comments or suggestions?</p>
+      <textarea name = "comment" placeholder = "Enter your comment here..."></textarea>
+      <div></div>
+      <input type = "submit" id = "submit">
+    </form>
+  </body>
+</html>
+  <body></body>
+</html>
